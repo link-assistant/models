@@ -14,7 +14,7 @@ model 'Claude Sonnet 4.5 (latest)'
   last updated at
     2025-09-29
   has knowledge cutoff at
-    2025-07-31
+    2025-01-31
   weights
     closed
   capabilities
@@ -38,7 +38,7 @@ model 'Claude Sonnet 4.5 (latest)'
     input
       3
     output
-      15.5
+      15
     cacheRead
       0.3
     cacheWrite

@@ -8,15 +8,16 @@ model 'grok-4-fast-reasoning'
   family
     'grok'
   status
-    active
+    deprecated
   released at
-    2026-01
+    2025-09-19
   last updated at
-    2026-01
+    2025-09-19
   weights
     closed
   capabilities
     (
+      reasoning
       tool calls
       temperature
       attachments
@@ -31,7 +32,7 @@ model 'grok-4-fast-reasoning'
     context
       '2 000 000'
     output
-      '2 000 000'
+      '30 000'
   costs
     input
       0.18

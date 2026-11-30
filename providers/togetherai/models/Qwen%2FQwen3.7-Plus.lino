@@ -1,0 +1,41 @@
+model 'Qwen3.7 Plus'
+  has id
+    'Qwen/Qwen3.7-Plus'
+  provider id
+    'togetherai'
+  provided by
+    'Together AI'
+  family
+    'qwen-plus'
+  status
+    active
+  released at
+    2026-06-02
+  last updated at
+    2026-06-02
+  has knowledge cutoff at
+    2025-04
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '131 072'
+  costs
+    input
+      0.32
+    output
+      1.28

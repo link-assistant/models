@@ -35,8 +35,8 @@ model 'GLM-5.2'
       '131 072'
   costs
     input
-      0.42
+      0.007
     output
-      1.32
+      6.8
     cacheRead
-      0.078
+      0.006

@@ -5,6 +5,8 @@ model 'Doubao Seed 2.0 Mini'
     'qiniu-ai'
   provided by
     'Qiniu'
+  family
+    'seed-mini'
   status
     active
   released at
@@ -19,14 +21,24 @@ model 'Doubao Seed 2.0 Mini'
       tool calls
       temperature
       attachments
+      structured output
     )
   modalities
     input
-      text image video
+      text image audio video
     output
       text
   limits
     context
       '256 000'
+    input
+      '224 000'
     output
-      '32 000'
+      '131 072'
+  costs
+    input
+      0.02898551
+    output
+      0.28985507
+    cacheRead
+      0.0057971

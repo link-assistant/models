@@ -21,6 +21,7 @@ model 'Nova Micro'
     (
       tool calls
       temperature
+      structured output
     )
   modalities
     input
@@ -38,4 +39,4 @@ model 'Nova Micro'
     output
       0.14
     cacheRead
-      0.00875
+      0.0087

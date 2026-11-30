@@ -35,6 +35,6 @@ model 'DeepSeek-V3.2'
       '65 536'
   costs
     input
-      0.28
+      0.26
     output
-      0.4
+      0.38

@@ -10,17 +10,13 @@ model 'Gemini Embedding 001'
   status
     active
   released at
-    2025-05-20
+    2025-07-14
   last updated at
-    2025-05-20
+    2025-07-14
   has knowledge cutoff at
     2025-05
   weights
     closed
-  capabilities
-    (
-      temperature
-    )
   modalities
     input
       text
@@ -28,6 +24,6 @@ model 'Gemini Embedding 001'
       text
   limits
     context
-      8192
+      2048
     output
-      1536
+      1

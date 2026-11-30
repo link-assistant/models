@@ -1,0 +1,43 @@
+model 'Inkling 2 Small'
+  has id
+    'accounts/fireworks/models/inkling-2-small'
+  provider id
+    'fireworks-ai'
+  provided by
+    'Fireworks AI'
+  family
+    'inkling-small'
+  status
+    experimental
+  released at
+    2026-11-05
+  last updated at
+    2026-11-12
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      0.3
+    output
+      1
+    cacheRead
+      0.03

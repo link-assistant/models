@@ -6,7 +6,7 @@ model 'Qwen3.7 Plus'
   provided by
     'Alibaba Coding Plan (China)'
   family
-    'qwen'
+    'qwen-plus'
   status
     active
   released at
@@ -22,17 +22,18 @@ model 'Qwen3.7 Plus'
       reasoning
       tool calls
       temperature
+      attachments
     )
   modalities
     input
-      text image
+      text image video
     output
       text
   limits
     context
       '1 000 000'
     output
-      '64 000'
+      '131 072'
   costs
     input
       0

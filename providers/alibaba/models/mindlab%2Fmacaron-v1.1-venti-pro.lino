@@ -1,0 +1,45 @@
+model 'Macaron V1.1 Venti Pro'
+  has id
+    'mindlab/macaron-v1.1-venti-pro'
+  provider id
+    'alibaba'
+  provided by
+    'Alibaba'
+  family
+    'macaron-venti'
+  status
+    active
+  released at
+    2026-09-22
+  last updated at
+    2026-09-22
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      2
+    output
+      10
+    cacheRead
+      0.1
+    cacheWrite
+      0.1

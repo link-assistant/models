@@ -6,9 +6,9 @@ model 'nemotron-voicechat'
   provided by
     'Nvidia'
   family
-    'nemotron'
+    'nemotron-voice'
   status
-    active
+    deprecated
   released at
     2026-03-16
   last updated at

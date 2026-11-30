@@ -6,11 +6,11 @@ model 'MiniMax M3'
   provided by
     'Vercel AI Gateway'
   family
-    'minimax-m3'
+    'minimax-m'
   status
     active
   released at
-    2026-05-31
+    2026-06-01
   last updated at
     2026-06-01
   weights
@@ -31,7 +31,7 @@ model 'MiniMax M3'
     context
       '1 000 000'
     output
-      '1 000 000'
+      '512 000'
   costs
     input
       0.3

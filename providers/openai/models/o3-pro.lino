@@ -8,7 +8,7 @@ model 'o3-pro'
   family
     'o-pro'
   status
-    active
+    deprecated
   released at
     2025-06-10
   last updated at

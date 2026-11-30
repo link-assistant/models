@@ -6,7 +6,7 @@ model 'Qwen Plus Character (Japanese)'
   provided by
     'Alibaba'
   family
-    'qwen'
+    'qwen-plus'
   status
     active
   released at
@@ -19,7 +19,6 @@ model 'Qwen Plus Character (Japanese)'
     closed
   capabilities
     (
-      tool calls
       temperature
     )
   modalities
@@ -37,3 +36,5 @@ model 'Qwen Plus Character (Japanese)'
       0.5
     output
       1.4
+    cacheRead
+      0.1

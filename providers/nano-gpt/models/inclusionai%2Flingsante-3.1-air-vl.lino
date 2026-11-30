@@ -1,0 +1,44 @@
+model 'LingSante 3.1 Air VL'
+  has id
+    'inclusionai/lingsante-3.1-air-vl'
+  provider id
+    'nano-gpt'
+  provided by
+    'NanoGPT'
+  family
+    'lingsante'
+  status
+    active
+  released at
+    2026-11-19
+  last updated at
+    2026-11-19
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '131 072'
+    input
+      '131 072'
+    output
+      '32 768'
+  costs
+    input
+      0.06
+    output
+      0.18
+    cacheRead
+      0.012

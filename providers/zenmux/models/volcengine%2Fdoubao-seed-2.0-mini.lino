@@ -5,8 +5,10 @@ model 'Doubao-Seed-2.0-mini'
     'zenmux'
   provided by
     'ZenMux'
+  family
+    'seed-mini'
   status
-    active
+    deprecated
   released at
     2026-02-14
   last updated at
@@ -24,12 +26,14 @@ model 'Doubao-Seed-2.0-mini'
     )
   modalities
     input
-      text image video
+      text image audio video
     output
       text
   limits
     context
       '256 000'
+    input
+      '224 000'
     output
       '64 000'
   costs

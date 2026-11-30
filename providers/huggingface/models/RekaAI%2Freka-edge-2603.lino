@@ -1,0 +1,39 @@
+model 'Reka Edge'
+  has id
+    'RekaAI/reka-edge-2603'
+  provider id
+    'huggingface'
+  provided by
+    'Hugging Face'
+  family
+    'reka'
+  status
+    active
+  released at
+    2026-03-11
+  last updated at
+    2026-03-11
+  weights
+    open
+  capabilities
+    (
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '16 384'
+    output
+      '14 745'
+  costs
+    input
+      0.1
+    output
+      0.1

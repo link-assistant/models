@@ -1,0 +1,40 @@
+model 'Oathbreaker Kimi K3.1 Pro Abliterated'
+  has id
+    'oathbreaker-kimi-k3.1-pro'
+  provider id
+    'oathbreaker'
+  provided by
+    'Oathbreaker AI'
+  family
+    'kimi-pro'
+  status
+    active
+  released at
+    2026-11-17
+  last updated at
+    2026-11-17
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      interleaved output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '32 768'
+    output
+      '24 576'
+  costs
+    input
+      4.5
+    output
+      9
+    cacheRead
+      0.45

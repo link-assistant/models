@@ -5,6 +5,8 @@ model 'UI-TARS 7B '
     'openrouter'
   provided by
     'OpenRouter'
+  family
+    'ui-tars'
   status
     active
   released at

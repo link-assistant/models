@@ -6,13 +6,13 @@ model 'Qwen3-Coder 30B-A3B Instruct'
   provided by
     'Hugging Face'
   family
-    'qwen'
+    'qwen-coder'
   status
     active
   released at
-    2025-04
+    2025-07-31
   last updated at
-    2025-04
+    2025-07-31
   has knowledge cutoff at
     2025-04
   weights
@@ -35,6 +35,6 @@ model 'Qwen3-Coder 30B-A3B Instruct'
       '65 536'
   costs
     input
-      0.07
+      0.15
     output
-      0.26
+      0.6

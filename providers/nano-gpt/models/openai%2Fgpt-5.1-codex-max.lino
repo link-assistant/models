@@ -13,6 +13,8 @@ model 'GPT 5.1 Codex Max'
     2025-11-13
   last updated at
     2025-11-13
+  has knowledge cutoff at
+    2024-09-30
   weights
     closed
   capabilities
@@ -36,6 +38,8 @@ model 'GPT 5.1 Codex Max'
       '128 000'
   costs
     input
-      2.5
+      1.25
     output
-      20
+      10
+    cacheRead
+      0.125

@@ -8,7 +8,7 @@ model 'Claude Opus 4.5 (latest)'
   family
     'claude-opus'
   status
-    active
+    deprecated
   released at
     2025-11-24
   last updated at

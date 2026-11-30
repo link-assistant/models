@@ -1,0 +1,38 @@
+model 'Seed Translation'
+  has id
+    'doubao-seed-translation-250915'
+  provider id
+    'volcengine'
+  provided by
+    'Volcengine Ark'
+  family
+    'seed-translation'
+  status
+    active
+  released at
+    2025-09-15
+  last updated at
+    2025-09-15
+  weights
+    closed
+  capabilities
+    (
+      temperature
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      4000
+    input
+      1000
+    output
+      3000
+  costs
+    input
+      0.17989
+    output
+      0.53966

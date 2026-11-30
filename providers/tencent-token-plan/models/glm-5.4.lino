@@ -1,0 +1,42 @@
+model 'GLM-5.4'
+  has id
+    'glm-5.4'
+  provider id
+    'tencent-token-plan'
+  provided by
+    'Tencent Token Plan'
+  family
+    'glm'
+  status
+    active
+  released at
+    2026-11-23
+  last updated at
+    2026-11-23
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '131 072'
+  costs
+    input
+      1.19773
+    output
+      4.192057
+    cacheRead
+      0.299433

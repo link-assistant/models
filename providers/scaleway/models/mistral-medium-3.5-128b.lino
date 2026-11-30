@@ -10,9 +10,9 @@ model 'Mistral Medium 3.5 128B'
   status
     active
   released at
-    2026-04-29
+    2026-04-28
   last updated at
-    2026-04-29
+    2026-04-28
   weights
     open
   capabilities
@@ -35,6 +35,6 @@ model 'Mistral Medium 3.5 128B'
       '16 384'
   costs
     input
-      1.5
+      1.68225
     output
-      7.5
+      8.41125
