@@ -8,11 +8,11 @@ model 'GLM 5.1'
   family
     'glm'
   status
-    active
+    deprecated
   released at
     2026-04-07
   last updated at
-    2026-06-11
+    2026-04-07
   weights
     open
   capabilities
@@ -35,8 +35,8 @@ model 'GLM 5.1'
       '80 000'
   costs
     input
-      1.54
+      1.33
     output
-      4.84
+      4.18
     cacheRead
-      0.286
+      0.247

@@ -8,7 +8,7 @@ model 'gpt-image-2'
   family
     'gpt-image'
   status
-    active
+    deprecated
   released at
     2026-04-21
   last updated at
@@ -31,10 +31,3 @@ model 'gpt-image-2'
       0
     output
       0
-  costs
-    input
-      5
-    output
-      30
-    cacheRead
-      1.25

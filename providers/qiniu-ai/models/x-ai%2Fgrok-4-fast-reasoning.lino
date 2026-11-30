@@ -1,16 +1,18 @@
-model 'X-Ai/Grok-4-Fast-Reasoning'
+model 'Grok 4 Fast'
   has id
     'x-ai/grok-4-fast-reasoning'
   provider id
     'qiniu-ai'
   provided by
     'Qiniu'
+  family
+    'grok'
   status
-    active
+    deprecated
   released at
-    2025-12-18
+    2025-09-19
   last updated at
-    2025-12-18
+    2025-09-19
   weights
     closed
   capabilities
@@ -22,11 +24,11 @@ model 'X-Ai/Grok-4-Fast-Reasoning'
     )
   modalities
     input
-      text image audio video
+      text image
     output
       text
   limits
     context
       '2 000 000'
     output
-      '2 000 000'
+      '30 000'

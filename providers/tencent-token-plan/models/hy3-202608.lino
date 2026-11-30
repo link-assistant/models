@@ -1,0 +1,44 @@
+model 'Hy3 (202608)'
+  has id
+    'hy3-202608'
+  provider id
+    'tencent-token-plan'
+  provided by
+    'Tencent Token Plan'
+  family
+    'hy'
+  status
+    active
+  released at
+    2026-07-06
+  last updated at
+    2026-07-06
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '256 000'
+    input
+      '192 000'
+    output
+      '128 000'
+  costs
+    input
+      0.149716
+    output
+      0.598865
+    cacheRead
+      0.037429

@@ -1,0 +1,43 @@
+model 'Macaron V1 Tall'
+  has id
+    'mindlab/macaron-v1-tall'
+  provider id
+    'alibaba'
+  provided by
+    'Alibaba'
+  family
+    'macaron-tall'
+  status
+    active
+  released at
+    2026-07-21
+  last updated at
+    2026-07-21
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 144'
+    output
+      '65 536'
+  costs
+    input
+      0.45
+    output
+      2.6
+    cacheRead
+      0.08
+    cacheWrite
+      0.08

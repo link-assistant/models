@@ -13,6 +13,8 @@ model 'Claude Fable 5'
     2026-06-07
   last updated at
     2026-06-09
+  has knowledge cutoff at
+    2026-01-31
   weights
     closed
   capabilities

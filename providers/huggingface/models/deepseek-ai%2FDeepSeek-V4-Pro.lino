@@ -6,7 +6,7 @@ model 'DeepSeek V4 Pro'
   provided by
     'Hugging Face'
   family
-    'deepseek-thinking'
+    'deepseek-pro'
   status
     active
   released at
@@ -37,8 +37,6 @@ model 'DeepSeek V4 Pro'
       '393 216'
   costs
     input
-      0.435
+      0.888188
     output
-      0.87
-    cacheRead
-      0.003625
+      1.5069

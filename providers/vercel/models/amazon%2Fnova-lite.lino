@@ -22,10 +22,11 @@ model 'Nova Lite'
       tool calls
       temperature
       attachments
+      structured output
     )
   modalities
     input
-      text image video
+      text image pdf
     output
       text
   limits

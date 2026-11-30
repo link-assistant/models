@@ -6,20 +6,19 @@ model 'Nano Banana'
   provided by
     'Abacus'
   family
-    'gemini-flash'
+    'nano-banana'
   status
     active
   released at
-    2025-08-26
+    2025-10-02
   last updated at
-    2025-08-26
+    2025-10-02
   has knowledge cutoff at
-    2024-06
+    2025-06
   weights
     closed
   capabilities
     (
-      reasoning
       temperature
       attachments
     )
@@ -30,11 +29,11 @@ model 'Nano Banana'
       text image
   limits
     context
-      '32 768'
+      '65 536'
     output
       '32 768'
   costs
     input
       0.3
     output
-      30
+      2.5

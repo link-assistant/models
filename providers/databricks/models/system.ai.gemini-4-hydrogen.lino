@@ -1,0 +1,44 @@
+model 'Gemini 4 Hydrogen'
+  has id
+    'system.ai.gemini-4-hydrogen'
+  provider id
+    'databricks'
+  provided by
+    'Databricks'
+  family
+    'gemini'
+  status
+    active
+  released at
+    2026-11-12
+  last updated at
+    2026-11-12
+  has knowledge cutoff at
+    2026-03
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '65 536'
+  costs
+    input
+      1.875
+    output
+      9.375
+    cacheRead
+      0.09375
+    cacheWrite
+      2.34375

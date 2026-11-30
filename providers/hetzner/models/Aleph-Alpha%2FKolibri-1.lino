@@ -1,0 +1,36 @@
+model 'Kolibri 1'
+  has id
+    'Aleph-Alpha/Kolibri-1'
+  provider id
+    'hetzner'
+  provided by
+    'Hetzner'
+  family
+    'kolibri'
+  status
+    active
+  released at
+    2026-10-03
+  last updated at
+    2026-10-03
+  has knowledge cutoff at
+    2026-06-18
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 144'
+    output
+      '262 144'

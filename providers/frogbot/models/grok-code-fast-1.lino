@@ -6,7 +6,7 @@ model 'Grok 4.1 Fast (Reasoning)'
   provided by
     'FrogBot'
   family
-    'grok'
+    'grok-code'
   status
     active
   released at

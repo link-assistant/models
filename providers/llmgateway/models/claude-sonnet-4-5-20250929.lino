@@ -4,7 +4,7 @@ model 'Claude Sonnet 4.5'
   provider id
     'llmgateway'
   provided by
-    'LLM Gateway'
+    'DevPass (LLM Gateway)'
   family
     'claude-sonnet'
   status
@@ -14,7 +14,7 @@ model 'Claude Sonnet 4.5'
   last updated at
     2025-09-29
   has knowledge cutoff at
-    2025-07-31
+    2025-01-31
   weights
     closed
   capabilities

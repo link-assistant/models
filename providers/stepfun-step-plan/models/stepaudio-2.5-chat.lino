@@ -1,0 +1,32 @@
+model 'StepAudio 2.5 Chat'
+  has id
+    'stepaudio-2.5-chat'
+  provider id
+    'stepfun-step-plan'
+  provided by
+    'StepFun Step Plan (China)'
+  family
+    'step-audio'
+  status
+    active
+  released at
+    2026-05-09
+  last updated at
+    2026-05-09
+  weights
+    closed
+  capabilities
+    (
+      temperature
+      attachments
+    )
+  modalities
+    input
+      text audio
+    output
+      text
+  limits
+    context
+      0
+    output
+      0

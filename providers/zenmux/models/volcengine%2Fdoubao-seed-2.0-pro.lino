@@ -5,8 +5,10 @@ model 'Doubao-Seed-2.0-pro'
     'zenmux'
   provided by
     'ZenMux'
+  family
+    'seed-pro'
   status
-    active
+    deprecated
   released at
     2026-02-14
   last updated at
@@ -30,6 +32,8 @@ model 'Doubao-Seed-2.0-pro'
   limits
     context
       '256 000'
+    input
+      '224 000'
     output
       '64 000'
   costs

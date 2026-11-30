@@ -8,16 +8,16 @@ model 'Whisper'
   family
     'whisper'
   status
-    active
+    deprecated
   released at
-    2022-09-21
+    2023-03-01
   last updated at
-    2022-09-21
+    2023-03-01
   weights
     closed
   capabilities
     (
-      temperature
+      attachments
     )
   modalities
     input

@@ -1,0 +1,45 @@
+model 'GLM-5.3-FlashX-Legal'
+  has id
+    'glm-5.3-flashx-legal'
+  provider id
+    'zhipuai'
+  provided by
+    'Zhipu AI'
+  family
+    'glm-flash-legal'
+  status
+    active
+  released at
+    2026-11-02
+  last updated at
+    2026-11-02
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image video pdf
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '131 072'
+  costs
+    input
+      0.29943
+    output
+      1.04801
+    cacheRead
+      0.08534
+    cacheWrite
+      0

@@ -36,6 +36,6 @@ model 'DeepSeek V4 Flash'
       '384 000'
   costs
     input
-      0.14
+      0.09
     output
-      0.28
+      0.18

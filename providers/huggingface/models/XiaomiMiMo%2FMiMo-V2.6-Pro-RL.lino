@@ -1,0 +1,39 @@
+model 'MiMo-V2.6-Pro'
+  has id
+    'XiaomiMiMo/MiMo-V2.6-Pro-RL'
+  provider id
+    'huggingface'
+  provided by
+    'Hugging Face'
+  family
+    'mimo-pro'
+  status
+    active
+  released at
+    2026-09-22
+  last updated at
+    2026-09-22
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      0.387
+    output
+      0.783

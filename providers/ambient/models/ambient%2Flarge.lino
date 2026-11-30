@@ -1,0 +1,43 @@
+model 'Ambient Large'
+  has id
+    'ambient/large'
+  provider id
+    'ambient'
+  provided by
+    'Ambient'
+  family
+    'glm'
+  status
+    active
+  released at
+    2026-06-13
+  last updated at
+    2026-06-13
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '202 752'
+  costs
+    input
+      0.045
+    output
+      0.25
+    cacheRead
+      0.0025
+    cacheWrite
+      0

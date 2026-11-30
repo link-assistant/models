@@ -30,11 +30,11 @@ model 'GLM-4.6'
       text
   limits
     context
-      '204 800'
+      '202 752'
     output
       '131 072'
   costs
     input
-      0.55
+      0.43
     output
-      2.2
+      1.75

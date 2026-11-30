@@ -26,14 +26,14 @@ model 'Claude Sonnet 4.6'
     )
   modalities
     input
-      text
+      text image
     output
       text
   limits
     context
       '409 600'
     output
-      '64 000'
+      '128 000'
   costs
     input
       3

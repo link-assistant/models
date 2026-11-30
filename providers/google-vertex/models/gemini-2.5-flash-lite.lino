@@ -8,11 +8,11 @@ model 'Gemini 2.5 Flash-Lite'
   family
     'gemini-flash-lite'
   status
-    active
+    deprecated
   released at
-    2025-06-17
+    2025-07-22
   last updated at
-    2025-06-17
+    2025-07-22
   has knowledge cutoff at
     2025-01
   weights
@@ -23,6 +23,7 @@ model 'Gemini 2.5 Flash-Lite'
       tool calls
       temperature
       attachments
+      structured output
     )
   modalities
     input

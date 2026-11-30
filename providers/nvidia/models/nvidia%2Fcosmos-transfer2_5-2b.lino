@@ -6,7 +6,7 @@ model 'cosmos-transfer2.5-2b'
   provided by
     'Nvidia'
   status
-    active
+    deprecated
   released at
     2026-02-26
   last updated at

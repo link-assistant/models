@@ -6,7 +6,7 @@ model 'DeepSeek-R1'
   provided by
     'Vercel AI Gateway'
   family
-    'deepseek-thinking'
+    'deepseek-r'
   status
     active
   released at
@@ -16,7 +16,7 @@ model 'DeepSeek-R1'
   has knowledge cutoff at
     2024-07
   weights
-    closed
+    open
   capabilities
     (
       reasoning
@@ -32,7 +32,7 @@ model 'DeepSeek-R1'
     context
       '128 000'
     output
-      '32 768'
+      8192
   costs
     input
       1.35

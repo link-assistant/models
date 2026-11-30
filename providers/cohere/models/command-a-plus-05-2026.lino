@@ -6,7 +6,7 @@ model 'Command A Plus'
   provided by
     'Cohere'
   family
-    'command-a'
+    'command-a-plus'
   status
     active
   released at
@@ -37,6 +37,6 @@ model 'Command A Plus'
       '64 000'
   costs
     input
-      2.5
+      0
     output
-      10
+      0
