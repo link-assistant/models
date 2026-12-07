@@ -13,8 +13,6 @@ model 'Qwen3 14B'
     2025-04-28
   last updated at
     2025-04-28
-  has knowledge cutoff at
-    2025-03-31
   weights
     open
   capabilities
@@ -31,11 +29,11 @@ model 'Qwen3 14B'
       text
   limits
     context
-      '131 702'
-    output
       '40 960'
+    output
+      '16 384'
   costs
     input
-      0.1
+      0.12
     output
       0.24

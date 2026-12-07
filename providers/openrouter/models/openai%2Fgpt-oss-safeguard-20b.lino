@@ -1,4 +1,4 @@
-model 'gpt-oss-safeguard-20b'
+model 'GPT OSS Safeguard 20B'
   has id
     'openai/gpt-oss-safeguard-20b'
   provider id
@@ -6,7 +6,7 @@ model 'gpt-oss-safeguard-20b'
   provided by
     'OpenRouter'
   family
-    'gpt-oss'
+    'gpt-oss-safeguard'
   status
     active
   released at
@@ -34,8 +34,8 @@ model 'gpt-oss-safeguard-20b'
       '65 536'
   costs
     input
-      0.075
+      0.17
     output
-      0.3
+      0.36
     cacheRead
-      0.0375
+      0.09

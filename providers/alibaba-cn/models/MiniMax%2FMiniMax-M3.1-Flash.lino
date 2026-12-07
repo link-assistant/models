@@ -1,0 +1,41 @@
+model 'MiniMax-M3.1-Flash'
+  has id
+    'MiniMax/MiniMax-M3.1-Flash'
+  provider id
+    'alibaba-cn'
+  provided by
+    'Alibaba (China)'
+  family
+    'minimax-m-flash'
+  status
+    active
+  released at
+    2026-10-19
+  last updated at
+    2026-10-19
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+      interleaved output
+    )
+  modalities
+    input
+      text image video
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '524 288'
+  costs
+    input
+      0.149813
+    output
+      0.599252
+    cacheRead
+      0.014981

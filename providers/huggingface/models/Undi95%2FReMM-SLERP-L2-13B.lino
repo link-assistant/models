@@ -1,0 +1,41 @@
+model 'ReMM SLERP 13B'
+  has id
+    'Undi95/ReMM-SLERP-L2-13B'
+  provider id
+    'huggingface'
+  provided by
+    'Hugging Face'
+  family
+    'remm'
+  status
+    active
+  released at
+    2023-07-22
+  last updated at
+    2023-07-22
+  has knowledge cutoff at
+    2023-06-30
+  weights
+    open
+  capabilities
+    (
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      6144
+    output
+      5529
+  costs
+    input
+      0.3
+    output
+      0.5
+    cacheRead
+      0.2

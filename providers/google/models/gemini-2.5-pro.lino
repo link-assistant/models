@@ -8,7 +8,7 @@ model 'Gemini 2.5 Pro'
   family
     'gemini-pro'
   status
-    active
+    deprecated
   released at
     2025-06-17
   last updated at
@@ -37,8 +37,8 @@ model 'Gemini 2.5 Pro'
       '65 536'
   costs
     input
-      1.25
+      0.75
     output
-      10
+      3.75
     cacheRead
-      0.125
+      0.075

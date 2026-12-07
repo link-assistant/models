@@ -1,0 +1,42 @@
+model 'MiniMax-M4'
+  has id
+    'MiniMax/MiniMax-M4'
+  provider id
+    'alibaba-cn'
+  provided by
+    'Alibaba (China)'
+  family
+    'minimax-m'
+  status
+    active
+  released at
+    2026-12-03
+  last updated at
+    2026-12-03
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '262 144'
+  costs
+    input
+      0.748432
+    output
+      2.99373
+    cacheRead
+      0.044906

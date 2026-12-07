@@ -1,0 +1,42 @@
+model 'MiniMax-M4'
+  has id
+    'minimax/m4'
+  provider id
+    'cloudflare-ai-gateway'
+  provided by
+    'Cloudflare AI Gateway'
+  family
+    'minimax-m'
+  status
+    active
+  released at
+    2026-12-03
+  last updated at
+    2026-12-03
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '262 144'
+  costs
+    input
+      0.8
+    output
+      3.1
+    cacheRead
+      0.05
+    cacheWrite
+      0.8

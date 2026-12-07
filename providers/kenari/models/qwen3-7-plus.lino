@@ -6,15 +6,13 @@ model 'Qwen3.7 Plus'
   provided by
     'Kenari'
   family
-    'qwen'
+    'qwen-plus'
   status
     active
   released at
     2026-06-02
   last updated at
     2026-06-02
-  has knowledge cutoff at
-    2025-04
   weights
     closed
   capabilities
@@ -22,19 +20,24 @@ model 'Qwen3.7 Plus'
       reasoning
       tool calls
       temperature
+      attachments
     )
   modalities
     input
-      text image
+      text image video
     output
       text
   limits
     context
       '1 000 000'
     output
-      '64 000'
+      '131 072'
   costs
     input
-      0
+      0.38285714
     output
-      0
+      1.48571429
+    cacheRead
+      0.07428571
+    cacheWrite
+      0.48

@@ -1,0 +1,42 @@
+model 'MiniMax-M4'
+  has id
+    'MiniMax-M4'
+  provider id
+    'minimax-coding-plan'
+  provided by
+    'MiniMax Token Plan (minimax.io)'
+  family
+    'minimax-m'
+  status
+    active
+  released at
+    2026-12-03
+  last updated at
+    2026-12-03
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '262 144'
+  costs
+    input
+      0
+    output
+      0
+    cacheRead
+      0
+    cacheWrite
+      0

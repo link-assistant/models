@@ -16,7 +16,9 @@ model 'Interfaze Beta'
   capabilities
     (
       reasoning
+      tool calls
       temperature
+      attachments
     )
   modalities
     input

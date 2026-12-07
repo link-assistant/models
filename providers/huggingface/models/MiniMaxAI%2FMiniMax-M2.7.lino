@@ -6,7 +6,7 @@ model 'MiniMax-M2.7'
   provided by
     'Hugging Face'
   family
-    'minimax'
+    'minimax-m'
   status
     active
   released at
@@ -30,13 +30,11 @@ model 'MiniMax-M2.7'
       text
   limits
     context
-      '204 800'
+      '196 608'
     output
       '131 072'
   costs
     input
-      0.3
+      0.6
     output
-      1.2
-    cacheRead
-      0.06
+      1.8

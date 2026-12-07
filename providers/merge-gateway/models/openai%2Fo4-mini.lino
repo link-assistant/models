@@ -1,4 +1,4 @@
-model 'o4-mini'
+model 'o4 Mini'
   has id
     'openai/o4-mini'
   provider id
@@ -14,7 +14,7 @@ model 'o4-mini'
   last updated at
     2025-04-16
   has knowledge cutoff at
-    2024-05
+    2024-06
   weights
     closed
   capabilities
@@ -26,7 +26,7 @@ model 'o4-mini'
     )
   modalities
     input
-      text image
+      text image pdf
     output
       text
   limits

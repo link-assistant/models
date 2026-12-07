@@ -6,15 +6,13 @@ model 'Qwen3.7 Plus'
   provided by
     'AIHubMix'
   family
-    'qwen'
+    'qwen-plus'
   status
     active
   released at
     2026-06-02
   last updated at
     2026-06-02
-  has knowledge cutoff at
-    2025-04
   weights
     closed
   capabilities
@@ -22,19 +20,20 @@ model 'Qwen3.7 Plus'
       reasoning
       tool calls
       temperature
+      attachments
       structured output
       interleaved output
     )
   modalities
     input
-      text
+      text image video
     output
       text
   limits
     context
       '991 000'
     output
-      '64 000'
+      '131 072'
   costs
     input
       0.282

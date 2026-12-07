@@ -6,9 +6,9 @@ model 'Qwen3-Omni Flash'
   provided by
     'Alibaba'
   family
-    'qwen'
+    'qwen-omni-flash'
   status
-    active
+    deprecated
   released at
     2025-09-15
   last updated at
@@ -22,6 +22,7 @@ model 'Qwen3-Omni Flash'
       reasoning
       tool calls
       temperature
+      attachments
     )
   modalities
     input

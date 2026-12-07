@@ -8,7 +8,7 @@ model 'Phi 4'
   family
     'phi'
   status
-    active
+    deprecated
   released at
     2025-01-10
   last updated at
@@ -31,7 +31,7 @@ model 'Phi 4'
     context
       '16 384'
     output
-      '16 384'
+      '14 745'
   costs
     input
       0.07

@@ -8,7 +8,7 @@ model 'Embed v3 Multilingual'
   family
     'cohere-embed'
   status
-    active
+    deprecated
   released at
     2023-11-07
   last updated at

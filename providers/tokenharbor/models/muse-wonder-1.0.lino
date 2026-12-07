@@ -1,0 +1,41 @@
+model 'Muse Wonder 1.0'
+  has id
+    'muse-wonder-1.0'
+  provider id
+    'tokenharbor'
+  provided by
+    'Token Harbor'
+  family
+    'muse-wonder'
+  status
+    active
+  released at
+    2026-10-12
+  last updated at
+    2026-10-12
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+    )
+  modalities
+    input
+      text image pdf
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '128 000'
+  costs
+    input
+      4
+    output
+      20
+    cacheRead
+      0.2

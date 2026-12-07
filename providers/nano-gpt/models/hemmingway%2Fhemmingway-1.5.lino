@@ -1,0 +1,38 @@
+model 'Hemmingway-1.5'
+  has id
+    'hemmingway/hemmingway-1.5'
+  provider id
+    'nano-gpt'
+  provided by
+    'NanoGPT'
+  status
+    active
+  released at
+    2026-11-30
+  last updated at
+    2026-11-30
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 144'
+    input
+      '262 144'
+    output
+      '32 768'
+  costs
+    input
+      0.72
+    output
+      2.7

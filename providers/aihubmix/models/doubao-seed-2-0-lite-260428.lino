@@ -6,7 +6,7 @@ model 'Doubao Seed 2.0 Lite 260428'
   provided by
     'AIHubMix'
   family
-    'seed'
+    'seed-lite'
   status
     active
   released at
@@ -26,20 +26,22 @@ model 'Doubao Seed 2.0 Lite 260428'
     )
   modalities
     input
-      text image video
+      text image video audio pdf
     output
       text
   limits
     context
       '256 000'
+    input
+      '224 000'
     output
       '128 000'
   costs
     input
-      0.08
+      0.09041
     output
-      0.51
+      0.54246
     cacheRead
-      0.01692
+      0.018082
     inputAudio
-      1.269
+      1.35615

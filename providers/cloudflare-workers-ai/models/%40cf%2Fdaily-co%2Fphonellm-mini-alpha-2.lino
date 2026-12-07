@@ -1,0 +1,37 @@
+model 'PhoneLLM Mini Alpha 2'
+  has id
+    '@cf/daily-co/phonellm-mini-alpha-2'
+  provider id
+    'cloudflare-workers-ai'
+  provided by
+    'Cloudflare Workers AI'
+  family
+    'phonellm-mini'
+  status
+    active
+  released at
+    2026-10-15
+  last updated at
+    2026-10-15
+  weights
+    open
+  capabilities
+    (
+      tool calls
+      temperature
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 140'
+    output
+      '262 140'
+  costs
+    input
+      0.06
+    output
+      0.24

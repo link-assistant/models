@@ -5,6 +5,8 @@ model 'GLM 5V Turbo'
     'zenmux'
   provided by
     'ZenMux'
+  family
+    'glmv-turbo'
   status
     active
   released at
@@ -28,7 +30,7 @@ model 'GLM 5V Turbo'
       text
   limits
     context
-      '200 000'
+      '202 752'
     output
       '128 000'
   costs

@@ -6,9 +6,9 @@ model 'Hy3'
   provided by
     'Tencent Token Plan'
   family
-    'Hy'
+    'hy'
   status
-    active
+    deprecated
   released at
     2026-07-06
   last updated at
@@ -20,6 +20,8 @@ model 'Hy3'
       reasoning
       tool calls
       temperature
+      structured output
+      interleaved output
     )
   modalities
     input
@@ -29,14 +31,7 @@ model 'Hy3'
   limits
     context
       '256 000'
-    output
-      '64 000'
-  costs
     input
-      0
+      '192 000'
     output
-      0
-    cacheRead
-      0
-    cacheWrite
-      0
+      '128 000'

@@ -4,7 +4,7 @@ model 'GLM-4.6'
   provider id
     'opencode'
   provided by
-    'OpenCode Zen'
+    'OpenCode'
   family
     'glm'
   status
@@ -30,7 +30,7 @@ model 'GLM-4.6'
       text
   limits
     context
-      '204 800'
+      '202 752'
     output
       '131 072'
   costs

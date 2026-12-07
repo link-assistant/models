@@ -1,0 +1,42 @@
+model 'DeepSeek V4.1 Flash 1017 Ultra-fast (Fireworks AI)'
+  has id
+    'fireworks/deepseek-v4.1-flash-1017-ultrafast'
+  provider id
+    'llmgateway-providers'
+  provided by
+    'LLM Gateway'
+  family
+    'deepseek'
+  status
+    active
+  released at
+    2026-12-03
+  last updated at
+    2026-12-03
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '393 216'
+  costs
+    input
+      1.2
+    output
+      4.8
+    cacheRead
+      0.024

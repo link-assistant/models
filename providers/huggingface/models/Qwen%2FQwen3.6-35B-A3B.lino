@@ -35,6 +35,8 @@ model 'Qwen3.6 35B-A3B'
       '65 536'
   costs
     input
-      0.15
+      0.1
     output
-      0.95
+      0.89
+    cacheRead
+      0.035

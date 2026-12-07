@@ -1,0 +1,34 @@
+model 'Riva Translate 4B Instruct v2'
+  has id
+    'nvidia/riva-translate-4b-instruct-v2'
+  provider id
+    'nvidia'
+  provided by
+    'Nvidia'
+  status
+    active
+  released at
+    2026-07-27
+  last updated at
+    2026-07-27
+  weights
+    open
+  capabilities
+    (
+      temperature
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      8192
+    output
+      4096
+  costs
+    input
+      0
+    output
+      0

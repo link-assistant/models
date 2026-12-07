@@ -1,0 +1,43 @@
+model 'Step 5'
+  has id
+    'step-5'
+  provider id
+    'opencode-go'
+  provided by
+    'OpenCode Go'
+  family
+    'step'
+  status
+    active
+  released at
+    2026-11-30
+  last updated at
+    2026-11-30
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+      interleaved output
+    )
+  modalities
+    input
+      text image video
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    input
+      '1 000 000'
+    output
+      '65 536'
+  costs
+    input
+      1
+    output
+      2.7
+    cacheRead
+      0.1

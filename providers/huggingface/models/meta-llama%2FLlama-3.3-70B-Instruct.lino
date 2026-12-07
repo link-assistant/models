@@ -32,9 +32,9 @@ model 'Llama-3.3-70B-Instruct'
     context
       '131 072'
     output
-      4096
+      '128 000'
   costs
     input
-      0.59
+      0.1
     output
-      0.79
+      0.32

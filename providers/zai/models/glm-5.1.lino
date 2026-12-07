@@ -30,7 +30,7 @@ model 'GLM-5.1'
       text
   limits
     context
-      '200 000'
+      '202 752'
     output
       '131 072'
   costs

@@ -1,0 +1,41 @@
+model 'Solar Mini 4.5'
+  has id
+    'upstage/solar-mini-4-5'
+  provider id
+    'openrouter'
+  provided by
+    'OpenRouter'
+  family
+    'solar-mini'
+  status
+    active
+  released at
+    2026-11-24
+  last updated at
+    2026-11-24
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '524 288'
+    output
+      '131 072'
+  costs
+    input
+      0.01
+    output
+      0.04
+    cacheRead
+      0.001

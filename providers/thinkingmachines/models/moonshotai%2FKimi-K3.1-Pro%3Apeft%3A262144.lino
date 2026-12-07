@@ -1,0 +1,39 @@
+model 'Kimi K3.1 Pro'
+  has id
+    'moonshotai/Kimi-K3.1-Pro:peft:262144'
+  provider id
+    'thinkingmachines'
+  provided by
+    'Thinking Machines'
+  family
+    'kimi-pro'
+  status
+    active
+  released at
+    2026-10-23
+  last updated at
+    2026-10-23
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 144'
+    output
+      '262 144'
+  costs
+    input
+      6
+    output
+      25
+    cacheRead
+      1.2

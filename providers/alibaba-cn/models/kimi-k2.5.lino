@@ -1,4 +1,4 @@
-model 'Moonshot Kimi K2.5'
+model 'Kimi K2.5'
   has id
     'kimi-k2.5'
   provider id
@@ -6,9 +6,9 @@ model 'Moonshot Kimi K2.5'
   provided by
     'Alibaba (China)'
   family
-    'kimi-k2'
+    'kimi'
   status
-    active
+    deprecated
   released at
     2026-01-27
   last updated at
@@ -22,6 +22,7 @@ model 'Moonshot Kimi K2.5'
       reasoning
       tool calls
       temperature
+      attachments
       interleaved output
     )
   modalities
@@ -32,10 +33,16 @@ model 'Moonshot Kimi K2.5'
   limits
     context
       '262 144'
+    input
+      '229 376'
     output
-      '32 768'
+      '98 304'
   costs
     input
       0.574
     output
-      2.411
+      3.011
+    cacheRead
+      0.1148
+    cacheWrite
+      0.7175

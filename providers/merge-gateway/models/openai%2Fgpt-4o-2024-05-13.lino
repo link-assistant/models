@@ -14,7 +14,7 @@ model 'GPT-4o (2024-05-13)'
   last updated at
     2024-05-13
   has knowledge cutoff at
-    2023-09
+    2023-10
   weights
     closed
   capabilities
@@ -26,7 +26,7 @@ model 'GPT-4o (2024-05-13)'
     )
   modalities
     input
-      text image
+      text image pdf
     output
       text
   limits

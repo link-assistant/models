@@ -6,7 +6,7 @@ model 'Qwen Image 2.0'
   provided by
     'Alibaba Token Plan (China)'
   family
-    'qwen'
+    'qwen-image'
   status
     active
   released at
@@ -18,10 +18,11 @@ model 'Qwen Image 2.0'
   capabilities
     (
       temperature
+      attachments
     )
   modalities
     input
-      text
+      text image
     output
       image
   limits

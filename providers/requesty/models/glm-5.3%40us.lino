@@ -1,0 +1,43 @@
+model 'GLM-5.3 (US)'
+  has id
+    'glm-5.3@us'
+  provider id
+    'requesty'
+  provided by
+    'Requesty'
+  family
+    'glm'
+  status
+    active
+  released at
+    2026-08-14
+  last updated at
+    2026-08-14
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '943 718'
+  costs
+    input
+      1.4
+    output
+      4.4
+    cacheRead
+      0.26
+    cacheWrite
+      1.4

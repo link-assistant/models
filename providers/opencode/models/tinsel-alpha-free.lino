@@ -1,0 +1,40 @@
+model 'Tinsel Alpha Free'
+  has id
+    'tinsel-alpha-free'
+  provider id
+    'opencode'
+  provided by
+    'OpenCode'
+  status
+    active
+  released at
+    2026-12-04
+  last updated at
+    2026-12-04
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image video audio pdf
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '524 288'
+  costs
+    input
+      0
+    output
+      0
+    cacheRead
+      0

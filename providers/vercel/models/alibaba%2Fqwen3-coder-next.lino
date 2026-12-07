@@ -6,20 +6,20 @@ model 'Qwen3 Coder Next'
   provided by
     'Vercel AI Gateway'
   family
-    'qwen'
+    'qwen-coder'
   status
     active
   released at
-    2025-07-22
+    2026-02-03
   last updated at
-    2026-02-19
+    2026-02-03
   weights
-    closed
+    open
   capabilities
     (
-      reasoning
       tool calls
       temperature
+      structured output
     )
   modalities
     input
@@ -30,7 +30,7 @@ model 'Qwen3 Coder Next'
     context
       '256 000'
     output
-      '256 000'
+      '65 536'
   costs
     input
       0.5

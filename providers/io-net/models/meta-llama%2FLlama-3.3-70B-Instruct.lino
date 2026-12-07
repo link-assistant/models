@@ -31,13 +31,11 @@ model 'Llama 3.3 70B Instruct'
     context
       '128 000'
     output
-      4096
+      '128 000'
   costs
     input
-      0.13
+      0.5466
     output
-      0.38
+      1.0226
     cacheRead
-      0.065
-    cacheWrite
-      0.26
+      0.2733

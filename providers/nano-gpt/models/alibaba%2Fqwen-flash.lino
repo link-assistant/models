@@ -1,0 +1,47 @@
+model 'Qwen Flash'
+  has id
+    'alibaba/qwen-flash'
+  provider id
+    'nano-gpt'
+  provided by
+    'NanoGPT'
+  family
+    'qwen-flash'
+  status
+    active
+  released at
+    2025-07-28
+  last updated at
+    2025-07-28
+  has knowledge cutoff at
+    2024-04
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '995 904'
+    input
+      '995 904'
+    output
+      '32 768'
+  costs
+    input
+      0.05
+    output
+      0.4
+    cacheRead
+      0.01
+    cacheWrite
+      0.063

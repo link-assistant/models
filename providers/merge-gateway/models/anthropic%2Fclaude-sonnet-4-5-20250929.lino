@@ -1,4 +1,4 @@
-model 'Claude Sonnet 4.5'
+model 'Claude Sonnet 4.5 (20250929)'
   has id
     'anthropic/claude-sonnet-4-5-20250929'
   provider id
@@ -14,7 +14,7 @@ model 'Claude Sonnet 4.5'
   last updated at
     2025-09-29
   has knowledge cutoff at
-    2025-07-31
+    2025-01-31
   weights
     closed
   capabilities
@@ -23,6 +23,7 @@ model 'Claude Sonnet 4.5'
       tool calls
       temperature
       attachments
+      structured output
     )
   modalities
     input

@@ -13,15 +13,20 @@ model 'GPT 4.1 Mini'
     2025-04-14
   last updated at
     2025-04-14
+  has knowledge cutoff at
+    2024-06
   weights
     closed
   capabilities
     (
+      tool calls
+      temperature
       attachments
+      structured output
     )
   modalities
     input
-      text image
+      text image pdf
     output
       text
   limits
@@ -36,3 +41,5 @@ model 'GPT 4.1 Mini'
       0.4
     output
       1.6
+    cacheRead
+      0.1

@@ -6,21 +6,20 @@ model 'Qwen3 Coder Flash'
   provided by
     'Alibaba'
   family
-    'qwen'
+    'qwen-coder-flash'
   status
-    active
+    deprecated
   released at
     2025-07-28
   last updated at
     2025-07-28
-  has knowledge cutoff at
-    2025-04
   weights
     closed
   capabilities
     (
       tool calls
       temperature
+      structured output
     )
   modalities
     input
@@ -37,3 +36,7 @@ model 'Qwen3 Coder Flash'
       0.3
     output
       1.5
+    cacheRead
+      0.06
+    cacheWrite
+      0.375

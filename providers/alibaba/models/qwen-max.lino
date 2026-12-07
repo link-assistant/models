@@ -6,9 +6,9 @@ model 'Qwen Max'
   provided by
     'Alibaba'
   family
-    'qwen'
+    'qwen-max'
   status
-    active
+    deprecated
   released at
     2024-04-03
   last updated at
@@ -21,6 +21,7 @@ model 'Qwen Max'
     (
       tool calls
       temperature
+      structured output
     )
   modalities
     input
@@ -37,3 +38,5 @@ model 'Qwen Max'
       1.6
     output
       6.4
+    cacheRead
+      0.32

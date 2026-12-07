@@ -6,15 +6,15 @@ model 'Qwen/Qwen3-Coder-480B-A35B-Instruct'
   provided by
     'SiliconFlow'
   family
-    'qwen'
+    'qwen-coder'
   status
     active
   released at
-    2025-07-31
+    2025-07-22
   last updated at
-    2025-11-25
+    2025-07-22
   weights
-    closed
+    open
   capabilities
     (
       tool calls

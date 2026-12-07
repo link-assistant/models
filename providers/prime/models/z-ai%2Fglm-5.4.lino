@@ -1,0 +1,43 @@
+model 'GLM 5.4'
+  has id
+    'z-ai/glm-5.4'
+  provider id
+    'prime'
+  provided by
+    'Prime Inference'
+  family
+    'glm'
+  status
+    active
+  released at
+    2026-11-23
+  last updated at
+    2026-11-23
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      1.2
+    output
+      4
+    cacheRead
+      0.22
+    cacheWrite
+      1.2

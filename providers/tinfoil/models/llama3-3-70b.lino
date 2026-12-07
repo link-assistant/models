@@ -21,7 +21,6 @@ model 'Llama-3.3-70B-Instruct'
     (
       tool calls
       temperature
-      attachments
     )
   modalities
     input
@@ -30,9 +29,9 @@ model 'Llama-3.3-70B-Instruct'
       text
   limits
     context
-      '128 000'
+      '131 072'
     output
-      4096
+      '128 000'
   costs
     input
       1.75

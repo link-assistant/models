@@ -4,7 +4,7 @@ model 'o3'
   provider id
     'llmgateway'
   provided by
-    'LLM Gateway'
+    'DevPass (LLM Gateway)'
   family
     'o'
   status
@@ -14,7 +14,7 @@ model 'o3'
   last updated at
     2025-04-16
   has knowledge cutoff at
-    2024-05
+    2024-06
   weights
     closed
   capabilities

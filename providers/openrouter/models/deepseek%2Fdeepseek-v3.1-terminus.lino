@@ -1,4 +1,4 @@
-model 'DeepSeek V3.1 Terminus'
+model 'DeepSeek-V3.1-Terminus'
   has id
     'deepseek/deepseek-v3.1-terminus'
   provider id
@@ -13,8 +13,6 @@ model 'DeepSeek V3.1 Terminus'
     2025-09-22
   last updated at
     2025-09-22
-  has knowledge cutoff at
-    2025-03-31
   weights
     open
   capabilities
@@ -33,11 +31,9 @@ model 'DeepSeek V3.1 Terminus'
     context
       '163 840'
     output
-      '32 768'
+      '163 840'
   costs
     input
       0.27
     output
-      0.95
-    cacheRead
-      0.13
+      1

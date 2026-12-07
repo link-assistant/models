@@ -1,0 +1,41 @@
+model 'Baidu: ERNIE-5.5-Flash-Preview'
+  has id
+    'baidu/ernie-5.5-flash-preview'
+  provider id
+    'kilo'
+  provided by
+    'Kilo Gateway'
+  family
+    'ernie'
+  status
+    active
+  released at
+    2026-11-10
+  last updated at
+    2026-11-10
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 024 000'
+    output
+      '921 600'
+  costs
+    input
+      0.28
+    output
+      1.13
+    cacheRead
+      0.028

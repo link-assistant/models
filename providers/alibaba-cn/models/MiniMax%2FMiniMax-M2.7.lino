@@ -6,7 +6,7 @@ model 'MiniMax-M2.7'
   provided by
     'Alibaba (China)'
   family
-    'minimax'
+    'minimax-m'
   status
     active
   released at
@@ -19,7 +19,7 @@ model 'MiniMax-M2.7'
     (
       reasoning
       tool calls
-      temperature
+      interleaved output
     )
   modalities
     input
@@ -33,10 +33,8 @@ model 'MiniMax-M2.7'
       '131 072'
   costs
     input
-      0.3
+      0.31513
     output
-      1.2
+      1.260521
     cacheRead
-      0.06
-    cacheWrite
-      0.375
+      0.063026

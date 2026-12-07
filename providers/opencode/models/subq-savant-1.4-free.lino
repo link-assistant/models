@@ -1,0 +1,41 @@
+model 'SubQ Savant 1.4 Free'
+  has id
+    'subq-savant-1.4-free'
+  provider id
+    'opencode'
+  provided by
+    'OpenCode'
+  family
+    'subq-savant'
+  status
+    beta
+  released at
+    2026-12-04
+  last updated at
+    2026-12-04
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image pdf
+    output
+      text
+  limits
+    context
+      '4 194 304'
+    output
+      '4 194 304'
+  costs
+    input
+      0
+    output
+      0
+    cacheRead
+      0

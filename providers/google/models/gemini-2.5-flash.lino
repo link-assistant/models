@@ -8,7 +8,7 @@ model 'Gemini 2.5 Flash'
   family
     'gemini-flash'
   status
-    active
+    deprecated
   released at
     2025-06-17
   last updated at
@@ -43,4 +43,4 @@ model 'Gemini 2.5 Flash'
     cacheRead
       0.03
     inputAudio
-      1
+      0.3

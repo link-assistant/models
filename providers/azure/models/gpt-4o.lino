@@ -8,13 +8,13 @@ model 'GPT-4o'
   family
     'gpt'
   status
-    active
+    deprecated
   released at
     2024-05-13
   last updated at
     2024-08-06
   has knowledge cutoff at
-    2023-09
+    2023-10
   weights
     closed
   capabilities
@@ -25,7 +25,7 @@ model 'GPT-4o'
     )
   modalities
     input
-      text image
+      text image pdf
     output
       text
   limits

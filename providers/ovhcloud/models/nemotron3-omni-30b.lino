@@ -1,0 +1,40 @@
+model 'nemotron3-omni-30b'
+  has id
+    'nemotron3-omni-30b'
+  provider id
+    'ovhcloud'
+  provided by
+    'OVHcloud AI Endpoints'
+  family
+    'nemotron-nano'
+  status
+    active
+  released at
+    2026-04-28
+  last updated at
+    2026-04-28
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '131 072'
+    output
+      '65 536'
+  costs
+    input
+      0.19
+    output
+      0.57

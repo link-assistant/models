@@ -1,0 +1,42 @@
+model 'Kimi K3.1 Pro Prime'
+  has id
+    'kimi-k3.1-pro-prime'
+  provider id
+    'alibaba-cn'
+  provided by
+    'Alibaba (China)'
+  family
+    'kimi-pro'
+  status
+    active
+  released at
+    2026-10-23
+  last updated at
+    2026-10-23
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '1 048 576'
+  costs
+    input
+      3.892624
+    output
+      20.361418
+    cacheRead
+      0.194631

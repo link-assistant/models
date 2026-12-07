@@ -16,10 +16,11 @@ model 'Wan2.7 Image Pro'
   capabilities
     (
       temperature
+      attachments
     )
   modalities
     input
-      text
+      text image
     output
       image
   limits

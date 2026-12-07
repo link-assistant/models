@@ -1,0 +1,40 @@
+model 'Qwen3.5 Omni Flash'
+  has id
+    'qwen3-5-omni-flash'
+  provider id
+    'empiriolabs'
+  provided by
+    'EmpirioLabs AI'
+  family
+    'qwen-omni-flash'
+  status
+    active
+  released at
+    2026-03-30
+  last updated at
+    2026-03-30
+  weights
+    closed
+  capabilities
+    (
+      tool calls
+      temperature
+      attachments
+    )
+  modalities
+    input
+      text image audio video
+    output
+      text audio
+  limits
+    context
+      '196 608'
+    output
+      '32 768'
+  costs
+    input
+      0.8
+    output
+      4.4
+    cacheRead
+      0.8

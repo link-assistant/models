@@ -31,4 +31,4 @@ model 'Step Router v1'
     input
       '256 000'
     output
-      '256 000'
+      '65 536'

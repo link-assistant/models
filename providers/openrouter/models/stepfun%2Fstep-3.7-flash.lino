@@ -5,6 +5,8 @@ model 'Step 3.7 Flash'
     'openrouter'
   provided by
     'OpenRouter'
+  family
+    'step-flash'
   status
     active
   released at

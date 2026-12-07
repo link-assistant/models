@@ -4,9 +4,9 @@ model 'MiniMax-M2.5'
   provider id
     'llmgateway'
   provided by
-    'LLM Gateway'
+    'DevPass (LLM Gateway)'
   family
-    'minimax'
+    'minimax-m'
   status
     active
   released at
@@ -28,7 +28,7 @@ model 'MiniMax-M2.5'
       text
   limits
     context
-      '228 700'
+      '204 800'
     output
       '131 072'
   costs

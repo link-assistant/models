@@ -1,0 +1,44 @@
+model 'Ergo 1.0'
+  has id
+    'amazon/ergo-1.0'
+  provider id
+    'vercel'
+  provided by
+    'Vercel AI Gateway'
+  family
+    'ergo'
+  status
+    active
+  released at
+    2026-12-01
+  last updated at
+    2026-12-01
+  has knowledge cutoff at
+    2026-05
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      1
+    output
+      3
+    cacheRead
+      0.03
+    cacheWrite
+      1.25

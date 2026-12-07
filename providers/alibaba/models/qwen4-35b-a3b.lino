@@ -1,0 +1,47 @@
+model 'Qwen4 35B-A3B'
+  has id
+    'qwen4-35b-a3b'
+  provider id
+    'alibaba'
+  provided by
+    'Alibaba'
+  family
+    'qwen'
+  status
+    active
+  released at
+    2026-12-04
+  last updated at
+    2026-12-04
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image video
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    input
+      '991 808'
+    output
+      '262 144'
+  costs
+    input
+      0.06
+    output
+      0.36
+    cacheRead
+      0.003
+    cacheWrite
+      0.075

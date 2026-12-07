@@ -13,8 +13,6 @@ model 'Qwen3-Next 80B-A3B Instruct'
     2025-09
   last updated at
     2025-09
-  has knowledge cutoff at
-    2025-04
   weights
     open
   capabilities

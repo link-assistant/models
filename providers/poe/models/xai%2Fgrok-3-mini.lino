@@ -8,7 +8,7 @@ model 'Grok 3 Mini'
   family
     'grok'
   status
-    active
+    deprecated
   released at
     2025-04-11
   last updated at
@@ -19,7 +19,6 @@ model 'Grok 3 Mini'
     (
       reasoning
       tool calls
-      attachments
     )
   modalities
     input

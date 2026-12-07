@@ -31,7 +31,7 @@ model 'GLM-4.7'
       text
   limits
     context
-      '204 800'
+      '202 752'
     output
       '131 072'
   costs
@@ -41,5 +41,3 @@ model 'GLM-4.7'
       2.2
     cacheRead
       0.11
-    cacheWrite
-      0
