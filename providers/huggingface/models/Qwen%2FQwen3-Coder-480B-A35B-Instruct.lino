@@ -1,4 +1,4 @@
-model 'Qwen3-Coder-480B-A35B-Instruct'
+model 'Qwen3-Coder 480B-A35B Instruct'
   has id
     'Qwen/Qwen3-Coder-480B-A35B-Instruct'
   provider id
@@ -6,21 +6,20 @@ model 'Qwen3-Coder-480B-A35B-Instruct'
   provided by
     'Hugging Face'
   family
-    'qwen'
+    'qwen-coder'
   status
     active
   released at
-    2025-07-23
+    2025-07-22
   last updated at
-    2025-07-23
-  has knowledge cutoff at
-    2025-04
+    2025-07-22
   weights
     open
   capabilities
     (
       tool calls
       temperature
+      structured output
     )
   modalities
     input
@@ -31,9 +30,11 @@ model 'Qwen3-Coder-480B-A35B-Instruct'
     context
       '262 144'
     output
-      '66 536'
+      '65 536'
   costs
     input
-      2
+      0.3
     output
-      2
+      1
+    cacheRead
+      0.1

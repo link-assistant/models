@@ -1,0 +1,39 @@
+model 'Seaglass Alpha Free'
+  has id
+    'seaglass-alpha-free'
+  provider id
+    'opencode'
+  provided by
+    'OpenCode'
+  status
+    active
+  released at
+    2026-11-26
+  last updated at
+    2026-11-26
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      interleaved output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      0
+    output
+      0
+    cacheRead
+      0

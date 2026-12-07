@@ -6,7 +6,7 @@ model 'GLM-5-Turbo'
   provided by
     'Z.AI'
   family
-    'glm'
+    'glm-turbo'
   status
     active
   released at
@@ -30,7 +30,7 @@ model 'GLM-5-Turbo'
       text
   limits
     context
-      '200 000'
+      '202 752'
     output
       '131 072'
   costs

@@ -6,7 +6,7 @@ model 'DeepSeek-R1-0528'
   provided by
     'Hugging Face'
   family
-    'deepseek-thinking'
+    'deepseek-r'
   status
     active
   released at
@@ -32,9 +32,11 @@ model 'DeepSeek-R1-0528'
     context
       '163 840'
     output
-      '163 840'
+      '32 768'
   costs
     input
-      3
+      0.5
     output
-      5
+      2.15
+    cacheRead
+      0.35

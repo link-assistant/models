@@ -1,0 +1,34 @@
+model 'Toolcall'
+  has id
+    'scaledown/toolcall'
+  provider id
+    'vercel'
+  provided by
+    'Vercel AI Gateway'
+  status
+    active
+  released at
+    2026-12-01
+  last updated at
+    2026-12-01
+  weights
+    closed
+  capabilities
+    (
+      tool calls
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      0
+  costs
+    input
+      0
+    output
+      0

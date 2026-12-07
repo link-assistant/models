@@ -6,15 +6,13 @@ model 'Qwen3.6 Plus'
   provided by
     'OrcaRouter'
   family
-    'qwen'
+    'qwen-plus'
   status
     active
   released at
     2026-04-02
   last updated at
     2026-04-02
-  has knowledge cutoff at
-    2025-04
   weights
     closed
   capabilities
@@ -22,6 +20,7 @@ model 'Qwen3.6 Plus'
       reasoning
       tool calls
       temperature
+      attachments
     )
   modalities
     input
@@ -35,10 +34,6 @@ model 'Qwen3.6 Plus'
       '65 536'
   costs
     input
-      0.5
+      0.276
     output
-      3
-    cacheRead
-      0.05
-    cacheWrite
-      0.625
+      1.651

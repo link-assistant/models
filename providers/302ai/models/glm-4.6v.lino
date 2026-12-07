@@ -6,7 +6,7 @@ model 'GLM-4.6V'
   provided by
     '302.AI'
   family
-    'glm'
+    'glmv'
   status
     active
   released at
@@ -31,7 +31,7 @@ model 'GLM-4.6V'
       text
   limits
     context
-      '128 000'
+      '131 072'
     output
       '32 768'
   costs

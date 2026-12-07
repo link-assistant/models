@@ -6,13 +6,13 @@ model 'GLM-4.7-Flash'
   provided by
     'Hugging Face'
   family
-    'glm'
+    'glm-flash'
   status
     active
   released at
-    2025-08-08
+    2026-01-19
   last updated at
-    2025-08-08
+    2026-01-19
   has knowledge cutoff at
     2025-04
   weights
@@ -31,11 +31,11 @@ model 'GLM-4.7-Flash'
       text
   limits
     context
-      '200 000'
+      '131 072'
     output
       '128 000'
   costs
     input
-      0
+      0.0605
     output
-      0
+      0.4

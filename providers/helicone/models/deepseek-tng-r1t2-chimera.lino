@@ -6,7 +6,7 @@ model 'DeepSeek TNG R1T2 Chimera'
   provided by
     'Helicone'
   family
-    'deepseek-thinking'
+    'chimera'
   status
     active
   released at
@@ -16,9 +16,10 @@ model 'DeepSeek TNG R1T2 Chimera'
   has knowledge cutoff at
     2025-07
   weights
-    closed
+    open
   capabilities
     (
+      reasoning
       tool calls
       temperature
     )
@@ -31,7 +32,7 @@ model 'DeepSeek TNG R1T2 Chimera'
     context
       '130 000'
     output
-      '163 840'
+      '130 000'
   costs
     input
       0.3

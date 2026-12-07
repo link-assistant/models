@@ -22,6 +22,7 @@ model 'GLM-4.6'
       reasoning
       tool calls
       temperature
+      interleaved output
     )
   modalities
     input
@@ -30,7 +31,7 @@ model 'GLM-4.6'
       text
   limits
     context
-      '204 800'
+      '202 752'
     output
       '131 072'
   costs

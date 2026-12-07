@@ -33,9 +33,13 @@ model 'Claude Sonnet 4.6'
     context
       '1 000 000'
     output
-      '64 000'
+      '128 000'
   costs
     input
-      0
+      3.6
     output
-      0
+      17.71
+    cacheRead
+      0.36
+    cacheWrite
+      4.46

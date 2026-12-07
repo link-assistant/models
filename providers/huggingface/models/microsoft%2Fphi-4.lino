@@ -1,0 +1,39 @@
+model 'Phi-4'
+  has id
+    'microsoft/phi-4'
+  provider id
+    'huggingface'
+  provided by
+    'Hugging Face'
+  family
+    'phi'
+  status
+    active
+  released at
+    2024-12-12
+  last updated at
+    2024-12-12
+  has knowledge cutoff at
+    2024-06
+  weights
+    open
+  capabilities
+    (
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '16 384'
+    output
+      '16 384'
+  costs
+    input
+      0.07
+    output
+      0.14

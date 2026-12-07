@@ -1,0 +1,43 @@
+model 'FW-Nemotron-3-Ultra-NVFP4'
+  has id
+    'fw-nemotron-3-ultra-nvfp4'
+  provider id
+    'azure-cognitive-services'
+  provided by
+    'Azure Cognitive Services'
+  family
+    'nemotron-ultra'
+  status
+    active
+  released at
+    2026-06-04
+  last updated at
+    2026-06-04
+  has knowledge cutoff at
+    2025-09
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      interleaved output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 144'
+    output
+      '128 000'
+  costs
+    input
+      0.66
+    output
+      2.64
+    cacheRead
+      0.13

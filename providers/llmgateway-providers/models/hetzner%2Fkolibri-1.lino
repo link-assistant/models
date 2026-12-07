@@ -1,0 +1,43 @@
+model 'Kolibri 1 (Hetzner)'
+  has id
+    'hetzner/kolibri-1'
+  provider id
+    'llmgateway-providers'
+  provided by
+    'LLM Gateway'
+  family
+    'kolibri'
+  status
+    active
+  released at
+    2026-10-03
+  last updated at
+    2026-10-03
+  has knowledge cutoff at
+    2026-06-18
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 144'
+    output
+      '131 072'
+  costs
+    input
+      0.08
+    output
+      0.33
+    cacheRead
+      0.021

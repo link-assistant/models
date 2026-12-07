@@ -10,18 +10,17 @@ model 'GPT-5-Mini'
   status
     active
   released at
-    2025-09-15
+    2025-08-07
   last updated at
-    2025-09-15
+    2025-08-07
   has knowledge cutoff at
-    2024-09-30
+    2024-05-31
   weights
     closed
   capabilities
     (
       reasoning
       tool calls
-      temperature
       attachments
     )
   modalities

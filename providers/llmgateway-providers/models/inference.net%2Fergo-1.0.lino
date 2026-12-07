@@ -1,0 +1,42 @@
+model 'Ergo 1.0 (Inference.net)'
+  has id
+    'inference.net/ergo-1.0'
+  provider id
+    'llmgateway-providers'
+  provided by
+    'LLM Gateway'
+  family
+    'ergo'
+  status
+    active
+  released at
+    2026-12-01
+  last updated at
+    2026-12-01
+  has knowledge cutoff at
+    2026-05
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      0.9
+    output
+      2.7
+    cacheRead
+      0.027

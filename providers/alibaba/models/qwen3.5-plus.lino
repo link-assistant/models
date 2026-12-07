@@ -6,15 +6,13 @@ model 'Qwen3.5 Plus'
   provided by
     'Alibaba'
   family
-    'qwen'
+    'qwen-plus'
   status
-    active
+    deprecated
   released at
     2026-02-16
   last updated at
     2026-02-16
-  has knowledge cutoff at
-    2025-04
   weights
     closed
   capabilities
@@ -22,6 +20,8 @@ model 'Qwen3.5 Plus'
       reasoning
       tool calls
       temperature
+      attachments
+      structured output
     )
   modalities
     input
@@ -38,5 +38,7 @@ model 'Qwen3.5 Plus'
       0.4
     output
       2.4
+    cacheWrite
+      0.5
     reasoning
       2.4

@@ -14,14 +14,13 @@ model 'GPT-4'
   last updated at
     2024-04-09
   has knowledge cutoff at
-    2023-11
+    2023-12
   weights
     closed
   capabilities
     (
       tool calls
       temperature
-      attachments
     )
   modalities
     input

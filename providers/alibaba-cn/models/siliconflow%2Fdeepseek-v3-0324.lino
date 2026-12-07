@@ -10,11 +10,11 @@ model 'siliconflow/deepseek-v3-0324'
   status
     active
   released at
-    2024-12-26
+    2025-03-24
   last updated at
     2025-11-25
   weights
-    closed
+    open
   capabilities
     (
       tool calls

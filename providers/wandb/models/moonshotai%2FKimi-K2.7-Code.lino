@@ -4,9 +4,9 @@ model 'Kimi K2.7 Code'
   provider id
     'wandb'
   provided by
-    'Weights & Biases'
+    'CoreWeave'
   family
-    'kimi-k2'
+    'kimi-code'
   status
     active
   released at
@@ -27,7 +27,7 @@ model 'Kimi K2.7 Code'
     )
   modalities
     input
-      text image
+      text image video
     output
       text
   limits
@@ -37,8 +37,8 @@ model 'Kimi K2.7 Code'
       '262 144'
   costs
     input
-      0.94
+      0.6
     output
-      4
+      3
     cacheRead
-      0.19
+      0.12

@@ -40,5 +40,3 @@ model 'GLM-4.5-Air'
       1.1
     cacheRead
       0.03
-    cacheWrite
-      0

@@ -12,15 +12,16 @@ model 'OpenAI GPT-4o'
   released at
     2024-05-13
   last updated at
-    2024-05-13
+    2024-08-06
   has knowledge cutoff at
-    2024-05
+    2023-10
   weights
     closed
   capabilities
     (
       tool calls
       temperature
+      attachments
     )
   modalities
     input

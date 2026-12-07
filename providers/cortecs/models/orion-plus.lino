@@ -1,0 +1,42 @@
+model 'Orion Plus'
+  has id
+    'orion-plus'
+  provider id
+    'cortecs'
+  provided by
+    'Cortecs'
+  family
+    'orion-plus'
+  status
+    active
+  released at
+    2026-09-22
+  last updated at
+    2026-09-22
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '262 144'
+    output
+      '32 768'
+  costs
+    input
+      0.104
+    output
+      0.613
+    cacheRead
+      0.026

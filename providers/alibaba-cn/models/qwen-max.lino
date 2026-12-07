@@ -6,9 +6,9 @@ model 'Qwen Max'
   provided by
     'Alibaba (China)'
   family
-    'qwen'
+    'qwen-max'
   status
-    active
+    deprecated
   released at
     2024-04-03
   last updated at
@@ -21,6 +21,7 @@ model 'Qwen Max'
     (
       tool calls
       temperature
+      structured output
     )
   modalities
     input
@@ -29,7 +30,7 @@ model 'Qwen Max'
       text
   limits
     context
-      '131 072'
+      '32 768'
     output
       8192
   costs

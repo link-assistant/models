@@ -6,9 +6,9 @@ model 'Qwen Plus'
   provided by
     'Alibaba'
   family
-    'qwen'
+    'qwen-plus'
   status
-    active
+    deprecated
   released at
     2024-01-25
   last updated at
@@ -22,6 +22,7 @@ model 'Qwen Plus'
       reasoning
       tool calls
       temperature
+      structured output
     )
   modalities
     input
@@ -38,5 +39,9 @@ model 'Qwen Plus'
       0.4
     output
       1.2
+    cacheRead
+      0.08
+    cacheWrite
+      0.5
     reasoning
       4

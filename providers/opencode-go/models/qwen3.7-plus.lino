@@ -6,7 +6,7 @@ model 'Qwen3.7 Plus'
   provided by
     'OpenCode Go'
   family
-    'qwen3.7-plus'
+    'qwen-plus'
   status
     active
   released at

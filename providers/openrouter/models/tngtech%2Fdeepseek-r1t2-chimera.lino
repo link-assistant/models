@@ -1,0 +1,40 @@
+model 'DeepSeek R1T2 Chimera'
+  has id
+    'tngtech/deepseek-r1t2-chimera'
+  provider id
+    'openrouter'
+  provided by
+    'OpenRouter'
+  family
+    'chimera'
+  status
+    active
+  released at
+    2025-07-02
+  last updated at
+    2025-07-02
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '131 072'
+    output
+      '32 768'
+  costs
+    input
+      1
+    output
+      2.625
+    cacheRead
+      0.02

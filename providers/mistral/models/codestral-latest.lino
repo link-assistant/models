@@ -8,7 +8,7 @@ model 'Codestral (latest)'
   family
     'codestral'
   status
-    active
+    deprecated
   released at
     2024-05-29
   last updated at
@@ -21,10 +21,12 @@ model 'Codestral (latest)'
     (
       tool calls
       temperature
+      attachments
+      structured output
     )
   modalities
     input
-      text
+      text pdf
     output
       text
   limits
@@ -37,3 +39,5 @@ model 'Codestral (latest)'
       0.3
     output
       0.9
+    cacheRead
+      0.03

@@ -1,0 +1,42 @@
+model 'Kimi K3.1 Pro'
+  has id
+    'kimi-k3-1-pro-261024'
+  provider id
+    'volcengine'
+  provided by
+    'Volcengine Ark'
+  family
+    'kimi-pro'
+  status
+    active
+  released at
+    2026-10-23
+  last updated at
+    2026-10-23
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image video pdf
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '1 048 576'
+  costs
+    input
+      1.94631
+    output
+      10.18071
+    cacheRead
+      0.19463

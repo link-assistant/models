@@ -1,0 +1,45 @@
+model 'GPT-6.2 Astra Healthcare'
+  has id
+    'gpt-6.2-astra-healthcare'
+  provider id
+    'edenai'
+  provided by
+    'Eden AI'
+  family
+    'gpt-astra'
+  status
+    active
+  released at
+    2026-11-24
+  last updated at
+    2026-11-24
+  has knowledge cutoff at
+    2026-05-18
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image pdf
+    output
+      text
+  limits
+    context
+      '922 000'
+    output
+      '128 000'
+  costs
+    input
+      8
+    output
+      40
+    cacheRead
+      0.4
+    cacheWrite
+      10

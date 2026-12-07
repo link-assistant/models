@@ -1,0 +1,42 @@
+model 'LongCat-2.0'
+  has id
+    'meituan-longcat/LongCat-2.0'
+  provider id
+    'siliconflow-cn'
+  provided by
+    'SiliconFlow (China)'
+  family
+    'longcat'
+  status
+    active
+  released at
+    2026-06-30
+  last updated at
+    2026-06-30
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      0.74967397
+    output
+      2.99869587
+    cacheRead
+      0.01499348

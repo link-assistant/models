@@ -1,4 +1,4 @@
-model 'o3'
+model 'OpenAI o3'
   has id
     'openai-o3'
   provider id
@@ -14,7 +14,7 @@ model 'o3'
   last updated at
     2025-04-16
   has knowledge cutoff at
-    2024-05
+    2024-06
   weights
     closed
   capabilities
@@ -26,7 +26,7 @@ model 'o3'
     )
   modalities
     input
-      text image pdf
+      text image
     output
       text
   limits

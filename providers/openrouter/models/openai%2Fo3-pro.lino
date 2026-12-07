@@ -8,13 +8,13 @@ model 'o3-pro'
   family
     'o-pro'
   status
-    active
+    deprecated
   released at
     2025-06-10
   last updated at
     2025-06-10
   has knowledge cutoff at
-    2024-05
+    2024-06
   weights
     closed
   capabilities

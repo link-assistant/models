@@ -1,0 +1,40 @@
+model 'Qwen4 35B A3B (consensusprotocol)'
+  has id
+    'consensusprotocol/qwen4-35b-a3b'
+  provider id
+    'llmgateway-providers'
+  provided by
+    'LLM Gateway'
+  family
+    'qwen'
+  status
+    active
+  released at
+    2026-12-04
+  last updated at
+    2026-12-04
+  weights
+    open
+  capabilities
+    (
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      0.05
+    output
+      0.3
+    cacheRead
+      0.005

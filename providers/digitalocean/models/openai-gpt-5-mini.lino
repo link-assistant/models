@@ -1,4 +1,4 @@
-model 'GPT-5 mini'
+model 'OpenAI GPT-5 Mini'
   has id
     'openai-gpt-5-mini'
   provider id
@@ -14,7 +14,7 @@ model 'GPT-5 mini'
   last updated at
     2025-08-07
   has knowledge cutoff at
-    2024-05-30
+    2024-05-31
   weights
     closed
   capabilities
@@ -32,6 +32,8 @@ model 'GPT-5 mini'
   limits
     context
       '400 000'
+    input
+      '272 000'
     output
       '128 000'
   costs

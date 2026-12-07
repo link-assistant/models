@@ -1,0 +1,38 @@
+model 'Qwen Flash Character'
+  has id
+    'qwen-flash-character'
+  provider id
+    'alibaba'
+  provided by
+    'Alibaba'
+  family
+    'qwen-flash'
+  status
+    active
+  released at
+    2026-01-13
+  last updated at
+    2026-01-13
+  weights
+    closed
+  capabilities
+    (
+      temperature
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '32 768'
+    output
+      '32 768'
+  costs
+    input
+      0.05
+    output
+      0.4
+    cacheRead
+      0.01

@@ -1,0 +1,44 @@
+model 'SubQ Savant 1.4'
+  has id
+    'subquadratic/subq-savant-1.4'
+  provider id
+    'kilo'
+  provided by
+    'Kilo Gateway'
+  family
+    'subq-savant'
+  status
+    active
+  released at
+    2026-12-02
+  last updated at
+    2026-12-02
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image pdf
+    output
+      text
+  limits
+    context
+      '4 194 304'
+    output
+      '4 194 304'
+  costs
+    input
+      0
+    output
+      0
+    cacheRead
+      0
+    reasoning
+      0

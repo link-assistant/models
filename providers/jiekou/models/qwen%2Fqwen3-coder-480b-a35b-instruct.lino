@@ -6,13 +6,13 @@ model 'Qwen3 Coder 480B A35B Instruct'
   provided by
     'Jiekou.AI'
   family
-    'qwen'
+    'qwen-coder'
   status
     active
   released at
-    2026-01
+    2025-07-22
   last updated at
-    2026-01
+    2025-07-22
   weights
     open
   capabilities
@@ -33,6 +33,6 @@ model 'Qwen3 Coder 480B A35B Instruct'
       '65 536'
   costs
     input
-      0.29
+      0.38
     output
-      1.2
+      1.55

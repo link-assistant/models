@@ -1,0 +1,37 @@
+model 'Beam 1.0 Contributor'
+  has id
+    'reflection/beam-contributor'
+  provider id
+    'vercel'
+  provided by
+    'Vercel AI Gateway'
+  family
+    'beam'
+  status
+    active
+  released at
+    2026-12-01
+  last updated at
+    2026-12-01
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      0
+    output
+      0

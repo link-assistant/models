@@ -6,20 +6,19 @@ model 'Phi-4-mini'
   provided by
     'Azure'
   family
-    'phi'
+    'phi-mini'
   status
     active
   released at
-    2024-12-11
+    2025-02-26
   last updated at
-    2024-12-11
+    2025-02-26
   has knowledge cutoff at
-    2023-10
+    2024-06
   weights
     open
   capabilities
     (
-      tool calls
       temperature
     )
   modalities
@@ -29,7 +28,7 @@ model 'Phi-4-mini'
       text
   limits
     context
-      '128 000'
+      '131 072'
     output
       4096
   costs

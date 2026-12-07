@@ -1,0 +1,41 @@
+model 'Amazon Ergo Abliterated (morph)'
+  has id
+    'morph/ergo-1.0-abliterated'
+  provider id
+    'llmgateway-providers'
+  provided by
+    'LLM Gateway'
+  family
+    'ergo'
+  status
+    active
+  released at
+    2026-12-05
+  last updated at
+    2026-12-05
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '131 072'
+  costs
+    input
+      2
+    output
+      6
+    cacheRead
+      0.06

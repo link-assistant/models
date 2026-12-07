@@ -1,4 +1,4 @@
-model 'o3-mini'
+model 'o3 Mini'
   has id
     'openai/o3-mini'
   provider id
@@ -14,7 +14,7 @@ model 'o3-mini'
   last updated at
     2025-01-29
   has knowledge cutoff at
-    2024-05
+    2023-10
   weights
     closed
   capabilities

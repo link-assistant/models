@@ -4,15 +4,17 @@ model 'Qwen MT Plus'
   provider id
     'novita-ai'
   provided by
-    'NovitaAI'
+    'Novita AI'
+  family
+    'qwen-mt-plus'
   status
     active
   released at
-    2025-09-03
+    2025-07-24
   last updated at
-    2025-09-03
+    2025-07-24
   weights
-    open
+    closed
   capabilities
     (
       temperature
@@ -29,6 +31,6 @@ model 'Qwen MT Plus'
       8192
   costs
     input
-      0.25
+      0.259
     output
-      0.75
+      0.775

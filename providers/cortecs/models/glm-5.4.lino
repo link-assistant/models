@@ -1,0 +1,42 @@
+model 'GLM-5.4'
+  has id
+    'glm-5.4'
+  provider id
+    'cortecs'
+  provided by
+    'Cortecs'
+  family
+    'glm'
+  status
+    active
+  released at
+    2026-11-23
+  last updated at
+    2026-11-23
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      text image
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '128 000'
+  costs
+    input
+      1.61
+    output
+      5.06
+    cacheRead
+      0.162

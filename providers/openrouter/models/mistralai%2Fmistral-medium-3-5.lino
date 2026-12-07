@@ -8,13 +8,13 @@ model 'Mistral Medium 3.5'
   family
     'mistral-medium'
   status
-    active
+    deprecated
   released at
-    2026-04-30
+    2026-04-28
   last updated at
-    2026-04-30
+    2026-04-28
   weights
-    closed
+    open
   capabilities
     (
       reasoning
@@ -32,7 +32,7 @@ model 'Mistral Medium 3.5'
     context
       '262 144'
     output
-      '262 144'
+      '209 715'
   costs
     input
       1.5

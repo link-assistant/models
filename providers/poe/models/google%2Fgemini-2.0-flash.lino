@@ -8,11 +8,13 @@ model 'Gemini-2.0-Flash'
   family
     'gemini-flash'
   status
-    active
+    deprecated
   released at
-    2024-12-11
+    2025-02-05
   last updated at
-    2024-12-11
+    2025-02-05
+  has knowledge cutoff at
+    2024-06
   weights
     closed
   capabilities

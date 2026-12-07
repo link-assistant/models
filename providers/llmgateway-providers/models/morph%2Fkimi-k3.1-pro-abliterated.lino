@@ -1,0 +1,41 @@
+model 'Kimi K3.1 Pro Abliterated (morph)'
+  has id
+    'morph/kimi-k3.1-pro-abliterated'
+  provider id
+    'llmgateway-providers'
+  provided by
+    'LLM Gateway'
+  family
+    'kimi-pro'
+  status
+    active
+  released at
+    2026-12-05
+  last updated at
+    2026-12-05
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '1 048 576'
+  costs
+    input
+      5
+    output
+      28
+    cacheRead
+      0.58

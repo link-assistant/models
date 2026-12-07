@@ -29,11 +29,13 @@ model 'GLM-5.2'
       text
   limits
     context
-      '262 144'
+      '1 048 576'
     output
       '131 072'
   costs
     input
-      1.4
+      0.5625
     output
-      4.4
+      1.8
+    cacheRead
+      0.105

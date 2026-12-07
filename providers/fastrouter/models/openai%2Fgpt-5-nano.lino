@@ -14,14 +14,13 @@ model 'GPT-5 Nano'
   last updated at
     2025-08-07
   has knowledge cutoff at
-    2024-10-01
+    2024-05-31
   weights
     closed
   capabilities
     (
       reasoning
       tool calls
-      temperature
       attachments
     )
   modalities
@@ -32,6 +31,8 @@ model 'GPT-5 Nano'
   limits
     context
       '400 000'
+    input
+      '272 000'
     output
       '128 000'
   costs

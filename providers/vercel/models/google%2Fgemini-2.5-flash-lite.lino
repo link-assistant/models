@@ -10,9 +10,9 @@ model 'Gemini 2.5 Flash Lite'
   status
     active
   released at
-    2025-06-17
+    2025-07-22
   last updated at
-    2025-06-17
+    2025-07-22
   has knowledge cutoff at
     2025-01
   weights
@@ -34,7 +34,7 @@ model 'Gemini 2.5 Flash Lite'
     context
       '1 048 576'
     output
-      '65 536'
+      '65 535'
   costs
     input
       0.1

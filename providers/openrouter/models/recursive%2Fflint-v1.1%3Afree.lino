@@ -1,0 +1,40 @@
+model 'Flint 1.1 (free)'
+  has id
+    'recursive/flint-v1.1:free'
+  provider id
+    'openrouter'
+  provided by
+    'OpenRouter'
+  family
+    'flint'
+  status
+    active
+  released at
+    2026-12-02
+  last updated at
+    2026-12-02
+  has knowledge cutoff at
+    2026-06-01
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '262 144'
+    output
+      '235 929'
+  costs
+    input
+      0
+    output
+      0

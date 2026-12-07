@@ -1,10 +1,10 @@
-model 'GPT-4.1 nano'
+model 'GPT-4.1 Nano'
   has id
     'gpt-4.1-nano'
   provider id
     'llmgateway'
   provided by
-    'LLM Gateway'
+    'DevPass (LLM Gateway)'
   family
     'gpt-nano'
   status
@@ -14,7 +14,7 @@ model 'GPT-4.1 nano'
   last updated at
     2025-04-14
   has knowledge cutoff at
-    2024-04
+    2024-06
   weights
     closed
   capabilities
@@ -22,7 +22,6 @@ model 'GPT-4.1 nano'
       tool calls
       temperature
       attachments
-      structured output
     )
   modalities
     input

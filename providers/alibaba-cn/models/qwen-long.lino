@@ -6,9 +6,9 @@ model 'Qwen Long'
   provided by
     'Alibaba (China)'
   family
-    'qwen'
+    'qwen-plus'
   status
-    active
+    deprecated
   released at
     2025-01-25
   last updated at
@@ -19,8 +19,8 @@ model 'Qwen Long'
     closed
   capabilities
     (
-      tool calls
       temperature
+      structured output
     )
   modalities
     input

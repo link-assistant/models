@@ -1,0 +1,39 @@
+model 'Qwen Plus Character'
+  has id
+    'qwen-plus-character'
+  provider id
+    'alibaba'
+  provided by
+    'Alibaba'
+  family
+    'qwen-plus'
+  status
+    active
+  released at
+    2026-01-30
+  last updated at
+    2026-01-30
+  weights
+    closed
+  capabilities
+    (
+      temperature
+      structured output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '131 072'
+    output
+      '32 768'
+  costs
+    input
+      0.5
+    output
+      1.4
+    cacheRead
+      0.1

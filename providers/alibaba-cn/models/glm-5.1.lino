@@ -10,9 +10,9 @@ model 'GLM-5.1'
   status
     active
   released at
-    2026-04-14
+    2026-04-07
   last updated at
-    2026-04-14
+    2026-04-07
   weights
     open
   capabilities
@@ -30,13 +30,17 @@ model 'GLM-5.1'
       text
   limits
     context
-      '202 752'
+      '202 745'
+    input
+      '202 745'
     output
-      '128 000'
+      '131 072'
   costs
     input
-      0.87
+      0.825
     output
-      3.48
+      3.301
     cacheRead
-      0.17
+      0.165
+    cacheWrite
+      1.03125

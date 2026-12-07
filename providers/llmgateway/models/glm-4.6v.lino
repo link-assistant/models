@@ -4,9 +4,9 @@ model 'GLM-4.6V'
   provider id
     'llmgateway'
   provided by
-    'LLM Gateway'
+    'DevPass (LLM Gateway)'
   family
-    'glm'
+    'glmv'
   status
     active
   released at
@@ -31,7 +31,7 @@ model 'GLM-4.6V'
       text
   limits
     context
-      '131 072'
+      '128 000'
     output
       '32 768'
   costs

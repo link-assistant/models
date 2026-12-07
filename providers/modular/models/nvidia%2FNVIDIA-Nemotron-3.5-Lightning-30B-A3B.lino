@@ -1,0 +1,43 @@
+model 'Nemotron 3.5 Lightning 30B A3B'
+  has id
+    'nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B'
+  provider id
+    'modular'
+  provided by
+    'Modular'
+  family
+    'nemotron-lightning'
+  status
+    active
+  released at
+    2026-08-11
+  last updated at
+    2026-08-11
+  has knowledge cutoff at
+    2025-09
+  weights
+    open
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      interleaved output
+    )
+  modalities
+    input
+      text
+    output
+      text
+  limits
+    context
+      '1 048 552'
+    output
+      '262 144'
+  costs
+    input
+      0.06
+    output
+      0.16
+    cacheRead
+      0.03

@@ -1,18 +1,18 @@
-model 'UI-TARS 7B '
+model 'UI-TARS 1.5 7B'
   has id
     'bytedance/ui-tars-1.5-7b'
   provider id
     'openrouter'
   provided by
     'OpenRouter'
+  family
+    'ui-tars'
   status
     active
   released at
-    2025-07-22
+    2025-04-16
   last updated at
-    2025-07-22
-  has knowledge cutoff at
-    2025-01-31
+    2025-04-16
   weights
     open
   capabilities

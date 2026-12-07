@@ -30,3 +30,5 @@ model 'Mistral Embed'
       0.1
     output
       0
+    cacheRead
+      0.01

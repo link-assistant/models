@@ -1,0 +1,46 @@
+model 'Google: Gemini Neon Latest'
+  has id
+    '~google/gemini-neon-latest'
+  provider id
+    'kilo'
+  provided by
+    'Kilo Gateway'
+  family
+    'gemini'
+  status
+    active
+  released at
+    2026-11-30
+  last updated at
+    2026-11-30
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+    )
+  modalities
+    input
+      audio pdf image text video
+    output
+      text
+  limits
+    context
+      '1 048 576'
+    output
+      '65 536'
+  costs
+    input
+      3
+    output
+      15
+    cacheRead
+      0.15
+    cacheWrite
+      0.041667
+    reasoning
+      7.5

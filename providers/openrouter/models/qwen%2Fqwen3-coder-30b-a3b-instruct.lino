@@ -6,15 +6,13 @@ model 'Qwen3-Coder 30B-A3B Instruct'
   provided by
     'OpenRouter'
   family
-    'qwen'
+    'qwen-coder'
   status
     active
   released at
-    2025-04
+    2025-07-31
   last updated at
-    2025-04
-  has knowledge cutoff at
-    2025-04
+    2025-07-31
   weights
     open
   capabilities
@@ -30,11 +28,11 @@ model 'Qwen3-Coder 30B-A3B Instruct'
       text
   limits
     context
-      '160 000'
+      '262 144'
     output
-      '32 768'
+      '65 536'
   costs
     input
       0.07
     output
-      0.27
+      0.28

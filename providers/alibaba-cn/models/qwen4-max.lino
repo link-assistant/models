@@ -1,0 +1,45 @@
+model 'Qwen4 Max'
+  has id
+    'qwen4-max'
+  provider id
+    'alibaba-cn'
+  provided by
+    'Alibaba (China)'
+  family
+    'qwen-max'
+  status
+    active
+  released at
+    2026-11-16
+  last updated at
+    2026-11-16
+  weights
+    closed
+  capabilities
+    (
+      reasoning
+      tool calls
+      temperature
+      attachments
+      structured output
+      interleaved output
+    )
+  modalities
+    input
+      text image video pdf
+    output
+      text
+  limits
+    context
+      '1 000 000'
+    output
+      '262 144'
+  costs
+    input
+      1.497163
+    output
+      4.491489
+    cacheRead
+      0.074858
+    cacheWrite
+      1.871454

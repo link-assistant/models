@@ -13,11 +13,16 @@ model 'GPT-4o mini'
     2024-07-18
   last updated at
     2024-07-18
+  has knowledge cutoff at
+    2023-10
   weights
     closed
   capabilities
     (
+      tool calls
+      temperature
       attachments
+      structured output
     )
   modalities
     input
@@ -33,6 +38,8 @@ model 'GPT-4o mini'
       '16 384'
   costs
     input
-      0.1496
+      0.15
     output
-      0.595
+      0.6
+    cacheRead
+      0.075

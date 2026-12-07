@@ -4,7 +4,7 @@ model 'GPT-4o mini'
   provider id
     'llmgateway'
   provided by
-    'LLM Gateway'
+    'DevPass (LLM Gateway)'
   family
     'gpt-mini'
   status
@@ -14,7 +14,7 @@ model 'GPT-4o mini'
   last updated at
     2024-07-18
   has knowledge cutoff at
-    2023-09
+    2023-10
   weights
     closed
   capabilities

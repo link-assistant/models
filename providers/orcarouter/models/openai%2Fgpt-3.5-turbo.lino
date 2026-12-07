@@ -36,5 +36,3 @@ model 'GPT-3.5-turbo'
       0.5
     output
       1.5
-    cacheRead
-      0
